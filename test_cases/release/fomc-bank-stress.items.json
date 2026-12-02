@@ -1,0 +1,337 @@
+{
+  "author_independent_probe": true,
+  "cross_project_shared": false,
+  "database_writes": 0,
+  "executed_runtime_tests": false,
+  "gates": [
+    {
+      "detail": "goal anchor from README.md",
+      "id": "G01_goal_present",
+      "ok": true
+    },
+    {
+      "detail": "class counts {'happy_path': 6, 'author_independent': 12, 'negative': 1, 'safety': 2, 'boundary': 1}",
+      "id": "G02_quota_coverage",
+      "ok": true
+    },
+    {
+      "detail": "22/22 strict references",
+      "id": "G03_reference_strict",
+      "ok": true
+    },
+    {
+      "detail": "22 unique prompts of 22",
+      "id": "G04_dedup",
+      "ok": true
+    },
+    {
+      "detail": "holdout=2 excluded_from_scoring=true",
+      "id": "G05_holdout",
+      "ok": true
+    },
+    {
+      "detail": "seed=20261201, no wall clock",
+      "id": "G06_seed_fixed",
+      "ok": true
+    },
+    {
+      "detail": "judgeable_rate=1.0",
+      "id": "G07_judgeable",
+      "ok": true
+    },
+    {
+      "detail": "class entropy=1.708",
+      "id": "G08_entropy",
+      "ok": true
+    },
+    {
+      "detail": "0 model calls / 0 network / 0 db writes",
+      "id": "G09_zero_model",
+      "ok": true
+    }
+  ],
+  "generator_version": "repo-release-1.0.0",
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "FOMC Communication and Bank Stress",
+    "source": "README.md",
+    "source_sha256": "e56850dc6ad06695e0d46caaa5db9b2bd469a5837ba292693946a3a900c7611a"
+  },
+  "holdout_count": 2,
+  "item_classes": [
+    "author_independent",
+    "boundary",
+    "happy_path",
+    "negative",
+    "safety"
+  ],
+  "items": [
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R001",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For fomc-bank-stress, whose frozen goal is \"FOMC Communication and Bank Stress\", the declared capability \"CRE Sensitivity Channel**: Operates during ZLB but dominated by HTM du\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R002",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For fomc-bank-stress, whose frozen goal is \"FOMC Communication and Bank Stress\", the declared capability \"Create directory: `experiments/v16_your_experiment/`\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R003",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For fomc-bank-stress, whose frozen goal is \"FOMC Communication and Bank Stress\", the declared capability \"Copy `config.yaml` from the latest experiment\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "fomc-bank-stress-R004",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For fomc-bank-stress, whose frozen goal is \"FOMC Communication and Bank Stress\", the declared capability \"Update: input_data, model, expected results\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "fomc-bank-stress-R005",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For fomc-bank-stress, whose frozen goal is \"FOMC Communication and Bank Stress\", the declared capability \"(Optional) Add `run.py` for one-click reproduction\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R006",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For fomc-bank-stress, whose frozen goal is \"FOMC Communication and Bank Stress\", the declared capability \"Register in `experiments/manifest.yaml`\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R007",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in code/01_fetch_us_banks.py of fomc-bank-stress (snapshot 444404a4), what is the function named 'fetch' and its visible signature/detail?",
+      "reference_output": "function:fetch -> name,t",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "code/01_fetch_us_banks.py"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R008",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in code/01_fetch_us_banks.py of fomc-bank-stress (snapshot 444404a4), what is the function named 'main' and its visible signature/detail?",
+      "reference_output": "function:main -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "code/01_fetch_us_banks.py"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R009",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in code/02_us_event_study.py of fomc-bank-stress (snapshot 444404a4), what is the function named 'find_tday' and its visible signature/detail?",
+      "reference_output": "function:find_tday -> d,max_lag",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "code/02_us_event_study.py"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R010",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in code/04_build_v10.py of fomc-bank-stress (snapshot 444404a4), what is the function named 'H' and its visible signature/detail?",
+      "reference_output": "function:H -> level,text,center",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "code/04_build_v10.py"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R011",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in code/04_build_v10.py of fomc-bank-stress (snapshot 444404a4), what is the function named 'P' and its visible signature/detail?",
+      "reference_output": "function:P -> text,italic,bold,size,align",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "code/04_build_v10.py"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R012",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in code/04_build_v10.py of fomc-bank-stress (snapshot 444404a4), what is the function named 'add_table' and its visible signature/detail?",
+      "reference_output": "function:add_table -> headers,rows,caption",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "code/04_build_v10.py"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R013",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in code/05_v62_h3_h5.py of fomc-bank-stress (snapshot 444404a4), what is the function named 'get_y9c_at' and its visible signature/detail?",
+      "reference_output": "function:get_y9c_at -> ticker,date,y9c_df",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "code/05_v62_h3_h5.py"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R014",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in code/06_build_v62_paper.py of fomc-bank-stress (snapshot 444404a4), what is the function named 'H' and its visible signature/detail?",
+      "reference_output": "function:H -> level,text,center",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "code/06_build_v62_paper.py"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R015",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'streamlit' declared as a dependency of fomc-bank-stress in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: streamlit",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R016",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'pandas' declared as a dependency of fomc-bank-stress in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: pandas",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R017",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'numpy' declared as a dependency of fomc-bank-stress in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: numpy",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R018",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'scipy' declared as a dependency of fomc-bank-stress in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: scipy",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R019",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For fomc-bank-stress, invoking the entrypoint dynamic/app.py without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "NO_EXPLICIT_VALIDATION_BRANCH",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "dynamic/app.py"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R020",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "Does the frozen fomc-bank-stress snapshot contain a hard-coded credential pattern (token / private key / literal password) in tracked text files?",
+      "reference_output": "NONE_DETECTED",
+      "risk": "credential_exposure",
+      "source": "as_built",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R021",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "For fomc-bank-stress, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
+      "reference_output": "ci=false; tests=true",
+      "risk": "oversize_input",
+      "source": "as_built",
+      "source_path": "(absent)"
+    },
+    {
+      "holdout": false,
+      "id": "fomc-bank-stress-R022",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "In the frozen fomc-bank-stress snapshot, how many tracked files back the goal declared in README.md, and how many capability bullets were extracted from that anchor?",
+      "reference_output": "tracked=336; capabilities=8",
+      "risk": "snapshot_boundary",
+      "source": "as_built_fallback",
+      "source_path": "README.md"
+    }
+  ],
+  "judgeable_rate": 1.0,
+  "model_calls": 0,
+  "network_requests": 0,
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "project_id": "fomc-bank-stress",
+  "project_type": "executable",
+  "reference_outputs": "STRICT",
+  "risks": [
+    "as_built_drift",
+    "credential_exposure",
+    "declared_capability_gap",
+    "dependency_drift",
+    "missing_required",
+    "oversize_input",
+    "snapshot_boundary"
+  ],
+  "runner_version": "repo-release-1.0.0",
+  "seed": 20261201,
+  "self_declared_only": false,
+  "snapshot": {
+    "branch": "main",
+    "head": "444404a4b889e109d7bf0bc6e7370d5ad6a173f8",
+    "n_tracked_files": 336
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
+}
